@@ -1,5 +1,3 @@
-## Notes on Edsby's API
-
 _A dictionary of terms, as well as some things I've noticed while reverse-engineering_
 
 Use this in conjunction with the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section as well as the comments in the Edsby class itself in order to understand how it all works.
