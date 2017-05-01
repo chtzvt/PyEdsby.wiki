@@ -1,4 +1,4 @@
-#Notes on Edsby's API
+## Notes on Edsby's API
 
 _A dictionary of terms, as well as some things I've noticed while reverse-engineering_
 
