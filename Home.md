@@ -1,8 +1,20 @@
 # Welcome to the PyEdsby wiki!
 
-I'll preface this by saying that Edsby is one of the _absolute worst_ pieces of software that I've _ever_ had the displeasure of attempting to work with, which is mainly a symptom of it being a thoroughly broken, poorly conceived product. Edsby exists only because CoreFour, with tantalizing educational dollars glittering in its beady little eyes, rushed to meet whatever MVP was proposed by the Districts contract, thus delivering a buggy and unreliable platform that does 70% of what it's supposed to do, roughly 65% of the time. As a product, Edsby more or less utterly fails at its original goal of being an all-in-one platform for the digital classroom, its only true success being that it unites teachers and students alike in their mutual hatred of a common enemy.
+I'll preface this by saying that Edsby is one of the _absolute worst_ pieces of software that I've _ever_ had the displeasure of attempting to work with, which is mainly a symptom of it being a thoroughly broken, poorly conceived product. 
 
-If you're working with this library (or, better yet, working with the Edsby API to extend it), I highly recommend checking out the [Design Choices](https://github.com/ctrezevant/PyEdsby/wiki/Design-Choices) and [Notes](https://github.com/ctrezevant/PyEdsby/wiki/Notes-on-Edsby's-API) sections of this wiki. They explains some of the basics of the data you send/get back, as well as some curious attributes of Edsby's design, which are useful to know.
+## What is Edsby?
+CoreFour Inc, the developers of [Edsby](http://www.edsby.com/), describe their product like so: 
+
+>Edsby is the most comprehensive learning and analytics platform available for K-12. It enables personalized learning 
+>experiences and gives school districts, regional or national governments powerful, new ways to measure and improve their
+>educational effectiveness.
+
+Edsby exists only because CoreFour, with tantalizing educational dollars glittering in its beady little eyes, rushed to meet whatever MVP was proposed by the Districts contract, thus delivering a buggy and unreliable platform that does 70% of what it's supposed to do, roughly 65% of the time. As a product, Edsby more or less utterly fails at its original goal of being an all-in-one platform for the digital classroom, its only true success being that it unites teachers and students alike in their mutual hatred of a common enemy.
+
+*Note that I was considering including a link to [CoreFour's site](http://corefour.com/) here, as well, but [they seem to be having some issues at the moment](https://i.imgur.com/inwroZv.png). How typical.
+
+
+Anyways, if you're working with this library (or, better yet, desiring to extend PyEdsby), I highly recommend checking out the [Design Choices](https://github.com/ctrezevant/PyEdsby/wiki/Design-Choices) and [Notes](https://github.com/ctrezevant/PyEdsby/wiki/Notes-on-Edsby's-API) sections of this wiki. They explains some of the basics of the data you send/get back, as well as some curious attributes of Edsby's design, which are useful to know.
 
 If you'd like to see a list of the methods and features available, see the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section.
 
