@@ -37,6 +37,6 @@ Now, I'm not going to smear a product without backing my claims up, somewhat, so
 
   - In addition to the above, Edsby likes to include lots of raw markup, CSS, and JavaScript (which they just `eval()`) in every single response, because...
 
-  - ... Rather than doing the sensible thing and use something like React or Angular, CoreFour has instead opted to roll their own framework for abstracting/manipulating the DOM. It works perfectly and [generates beautiful markup](https://i.imgur.com/SlH15kz.png).
+  - ... Rather than doing the sensible thing and use something like React or Angular, CoreFour has instead opted to roll their own framework for abstracting/manipulating the DOM. It works perfectly and [generates beautiful markup](https://www.ctis.me/projects/PyEdsby/edsbyMarkup.png).
 
 
