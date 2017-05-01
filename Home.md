@@ -6,4 +6,6 @@ If you're working with this library (or, better yet, working with the Edsby API 
 
 If you'd like to see a list of the methods and features available, see the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section.
 
+For a very basic example of how to get started, see [Getting Started](https://github.com/ctrezevant/PyEdsby/wiki/Getting-Started). A more comprehensive example of may be found in [example.py](https://github.com/ctrezevant/PyEdsby/blob/master/example.py).
+
 Enjoy!
