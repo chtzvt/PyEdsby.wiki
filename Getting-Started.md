@@ -1,5 +1,3 @@
-# Getting Started
-
 Instantiating and using PyEdsby is very simple. Here's a small example:
 
 ```python
