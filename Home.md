@@ -4,6 +4,6 @@ I'll preface this by saying that Edsby is one of the _absolute worst_ pieces of 
 
 If you're working with this library (or, better yet, working with the Edsby API to extend it), I highly recommend checking out the [Design Choices](https://github.com/ctrezevant/PyEdsby/wiki/Design-Choices) and [Notes](https://github.com/ctrezevant/PyEdsby/wiki/Notes-on-Edsby's-API) sections of this wiki. They explains some of the basics of the data you send/get back, as well as some curious attributes of Edsby's design, which are useful to know.
 
-If you'd like to see a list of the methods and features available, see the [Methods][https://github.com/ctrezevant/PyEdsby/wiki/Methods) section.
+If you'd like to see a list of the methods and features available, see the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section.
 
 Enjoy!
