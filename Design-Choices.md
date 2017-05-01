@@ -1,4 +1,4 @@
-# Notes on Edsby's Design
+## Notes on Edsby's Design
 
 Now, I'm not going to smear a product without backing my claims up, somewhat, so here are a few examples of Edsby's questionable design choices (I'm sure there's more that I either haven't yet come across or can't remember at the moment, but these are a few of the most illuminating examples):
 
