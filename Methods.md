@@ -6,19 +6,25 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `login(username='your_username', password='your_password')`: Begins a session and authenticates your user. This is required before calling any other methods. Note that you _will_ have to include your credentials in cleartext here, as Edsby has no way to provision any kind of authentication tokens. This method handles the entire login process for you.
 
+- `logout()`: Overwrites the session and clears all authentication keys/student metadata, which deauthenticates your session (effectively logging you out).
+
 - `setHeaders(headers)`: Allows you to manually set the headers used in every API call, overriding the default set. Useful if you need to imitate a mobile device, or if your instance requires specific/custom headers.
 
 - `getHeaders()`: Returns a dict containing the headers currently in use.
 
 - `setCookies(cookies)`: Allows cookies to be manually set or modified (initially set automatically by the getSession method). This is useful if you want to open a session once, save its cookies to disk, and load those cookies when your script is run again (skipping another login call, thus saving time). 
 
-- `getCookies()`: Returns all of your session's cookies. 
+- `getCookies()`: Returns all of the current session's cookies. 
 
 - `getStudentData()`: May be used to retrieve student metadata (nid, unid, name, and so on).
 
 - `setStudentData(studentData)`:  Can be used to modify the internally held student metadata.
 
+- `clearStudentData()`: Clears all internally held student data.
+
 - `getSession()`: Retrieves fresh cookies from your Edsby instance each time it's called. Does not overwrite cookies in current use. Useful more or less only as a helper for the `login` method.
+
+- `endSession()`: Overwrites the current session, which effectively logs the user out.
 
 - `getauthData(loginData)`: Retrieves a variety of authentication data from Edsby (server nonces, keys, etc), which are then used by sendAuthenticationData to complete user authentication.
 
