@@ -86,19 +86,19 @@ For information regarding data that is passed/returned, see [Schemas](https://gi
 
 - `getClassPlan(classNID)`: Course assignment outline, shows upcoming and historical assignments for the course.
 
-- `getStudentNotifications(self)`: Retrieves all current/pending notifications for the student.
+- `getStudentNotifications()`: Retrieves all current/pending notifications for the student.
 
-- `getCalendarData(self)`: Returns all available calendar data (due/overdue assignments, events, schedules).
+- `getCalendarData()`: Returns all available calendar data (due/overdue assignments, events, schedules).
 
-- `getCalendarDueAssignments(self)`: Get calendar entries for all upcoming due assignments.
+- `getCalendarDueAssignments()`: Get calendar entries for all upcoming due assignments.
 
-- `getCalendarOverdueAssignments(self)`: Get calendar entries for currently overdue assignments.
+- `getCalendarOverdueAssignments()`: Get calendar entries for currently overdue assignments.
 
-- `getCalendarEvents(self)`: Get all available calendar events.
+- `getCalendarEvents()`: Get all available calendar events.
 
-- `getCalendarSchedules(self)`: Returns calendar entries containing school scheduling information.
+- `getCalendarSchedules()`: Returns calendar entries containing school scheduling information.
 
-- `getDirectMessages(self)`: Returns ALL direct Edsby messages from your inbox.
+- `getDirectMessages()`: Returns ALL direct Edsby messages from your inbox.
 
 - `sendDirectMessage(message)`: Sends a direct message to a specified user the message dict passed to this method should be structured like so:
 
