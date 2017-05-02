@@ -13,17 +13,22 @@ Edsby exists only because CoreFour, with tantalizing educational dollars glitter
 
 *Note that I was considering including a link to [CoreFour's site](http://corefour.com/) here, as well, but [they seem to be having some issues at the moment](https://www.ctis.me/projects/PyEdsby/coreFour.png). How typical.
 
+***
 
-Anyways, if you're working with this library (or, better yet, desiring to extend PyEdsby), I highly recommend checking out the [Design Choices](https://github.com/ctrezevant/PyEdsby/wiki/Design-Choices) and [Notes](https://github.com/ctrezevant/PyEdsby/wiki/Notes-on-Edsby's-API) sections of this wiki. They explains some of the basics of the data you send/get back, as well as some curious attributes of Edsby's design, which are useful to know.
+Anyways, if you're working with this library (or, better yet, desire to extend PyEdsby), I highly recommend checking out the [Design Choices](https://github.com/ctrezevant/PyEdsby/wiki/Design-Choices) and [Notes](https://github.com/ctrezevant/PyEdsby/wiki/Notes-on-Edsby's-API) sections of this wiki. They explains some of the basics of the data you send/get back, as well as some curious attributes of Edsby's design, which are useful to know.
 
-If you'd like to see a list of the methods and features available, see the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section.
+If you'd like to see a list of the methods and features available, see the [Methods](https://github.com/ctrezevant/PyEdsby/wiki/Methods) section, which documents all PyEdsby methods available to you. This documentation is also located within the PyEdsby class file, itself.
 
 For a very basic example of how to get started, see [Getting Started](https://github.com/ctrezevant/PyEdsby/wiki/Getting-Started). A more comprehensive example of may be found in [example.py](https://github.com/ctrezevant/PyEdsby/blob/master/examples/example.py).
 
 Enjoy!
 
 
+***
 
 _Dear CoreFour:_
+_If you're reading this, please add me to your [Edsby Enthusiasts List](http://www.edsby.com/partners/) so I can receive free Edsby merch in the mail that I can promptly proceed to burn. Consider it a thank you, on behalf of my classmates and teachers, for making the last 4 years of keeping up with my grades and assignments utterly terrible._
 
-_If you're reading this, please add me to your [Edsby Enthusiasts List](http://www.edsby.com/partners/) so I can receive free Edsby merch in the mail that I can proceed to promptly burn. Consider it a thank you, on behalf of my classmates and teachers, for making the last 4 years of keeping up with my grades and assignments utterly terrible._
+
+_The Edsby trademark and brand are property of CoreFour, Inc._
+_This software is unofficial and not supported by CoreFour in any way._
