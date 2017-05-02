@@ -121,6 +121,8 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `getClassmates(classNID)`: Returns a list of all member students of a class. Say hi to your classmates!
 
+- `getAllClassRosters()`: This function calls getClassIDList and adds all available roster information from each class to it.
+
 - `getClassFeed(classNID)`: Retrieves the feed of all assignments and messages posted in the class.
 
 - `getClassCalendar(classNID)`: Course calendar- returns calendar entries for the specified course.
