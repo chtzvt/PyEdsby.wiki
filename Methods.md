@@ -30,7 +30,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `getRawClassData()`: Returns raw class data, which looks like this:
 
-```json
+```
 "r<course RID>": {
     "nodetype": 3,
     "Title": "<human readable name>",
@@ -60,7 +60,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `getClassIDList()`: Returns a parsed list of all available classes, with each entry appearing like so:
 
-```json
+```
 "Class NID": {
     "human_name": "Class Name",
     "rid": Class RID,
@@ -71,7 +71,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `getAllClassAverages()`: Retrieves all available averages for all classes you're enrolled in. Returns a dict similar to `getClassIDList`, but with an added averages property.
 
-```json
+```
 "<Class NID>": {
     "human_name": "<Class Name>",
     "rid": <Class RID>,
@@ -88,7 +88,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `getClassAssignmentList(classNID, classRID)`: Gathers all available, published assignment data from a specified class, and computes scores for each. Returns an object with all available data about the assignments (including a computed percentage), ordered by NID:
 
-```json
+```
 "<NID>": {
     "sdate": "<guess: share date(?)>",
     "graded": <1 or 0, whether assignment was graded>,
@@ -145,7 +145,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `sendDirectMessage(message)`: Sends a direct message to a specified user the message dict passed to this method should be structured like so:
 
-```json
+```
 {
     'nodetype': 4.0,
     'to': NID of user,
@@ -159,7 +159,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `postMessageInClassFeed(classNID, message)`: Posts a message in the class feed. This takes a dict called message, which looks like this:
 
-```json
+```
 {
     'text': '<the message text>',
     'url': '<an optional URL, shows up as a hyperlink in Edsby>',
@@ -173,7 +173,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `postReplyInClassFeed(classNID, message)`: Posts a reply to a message in the class feed. This takes a dict called message, which looks like this:
 
-```json
+```
 {
     'text': '<the message text>',
     'url': '<an optional URL, shows up as a hyperlink in Edsby>',
@@ -189,7 +189,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 - `postFileInClassFeed(classNID, message, fileName, filePath)`: Posts a message with an accompanying file in the class feed. This takes a dict called message, which looks like this:
 
-```json
+```
 {
     'text': '<the message text>',
     'url': '<an optional URL, shows up as a hyperlink in Edsby>',
@@ -210,4 +210,3 @@ This page documents all methods currently available in the PyEdsby library, thei
 - `getAttachmentDownloadURL(classNID, feedItemNID, feedItemRID, attachmentNID)`: Generates the URL to download a particular file from Edsby, as such URLs are long and verbose. Helper function to downloadAttachment. Useful if you want to handle file downloading in another application (If you do, make sure you also take the session cookies with you).
 
 - `downloadAttachment(classNID, feedItemNID, feedItemRID, attachmentNID, filePath)`: Downloads an attachment from Edsby to the specified local path. You could, for example, check a courses' feed at a regular interval, and then download any new files attached to new posts. 
-
