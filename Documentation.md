@@ -4,6 +4,7 @@ This page documents all methods currently available in the PyEdsby library, thei
 
 For information regarding data that is passed/returned, see [Schemas](https://github.com/ctrezevant/PyEdsby/wiki/Schemas).
 
+PyEdsby is powered by the excellent [python-requests](https://github.com/kennethreitz/requests) library, which is used for all HTTP calls. Because of this, you may also find it useful to review the [requests documentation](http://docs.python-requests.org/en/master/).
 
 # Constructor
 
@@ -16,7 +17,7 @@ For information regarding data that is passed/returned, see [Schemas](https://gi
 
   - `meta`: To save time, you can pass a dict with your Edsby instance metadata here. If you choose to do this, the only required metadata is the NID (e.g. `{'nid': 'your_instance_NID'}`). If not provided, PyEdsby will automatically attempt to retrieve your instance NID. [More information](https://github.com/ctrezevant/PyEdsby/issues/2)
 
-  - `session`: You can use a custom [Session object](http://docs.python-requests.org/en/master/user/advanced/#session-objects) for PyEdsby to use, if you don't want it to create its own.
+  - `session`: You can pass a custom [Session object](http://docs.python-requests.org/en/master/user/advanced/#session-objects) for PyEdsby to use, if you don't want it to create its own.
   
   - `username`, `password`: If given, your PyEdsby instance will authenticate itself at the time of instantiation. This saves a call to the `login()` method later.
 
@@ -37,7 +38,7 @@ For information regarding data that is passed/returned, see [Schemas](https://gi
 
   - `getCookies()`: Returns all of the current session's cookies.
 
-  - `setCookies(cookies)`: Allows cookies to be manually set or modified (initially set automatically by the getSession method). This is useful if you want to open a session once, save its cookies to disk, and load those cookies when your script is run again (skipping another login call, thus saving time).
+  - `setCookies(cookies)`: Allows for modification of PyEdsby's session cookies, which are initially set automatically by the getSession method. This is useful if you want to open a session once, save its cookies to disk, and load those cookies when your script is run again (skipping another login call, thus saving time). Cookies can be passed to this method as either a cookiejar string or a dict.
 
 
 
