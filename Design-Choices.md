@@ -1,8 +1,8 @@
-Notes on Edsby's Design
+## Notes on Edsby's Design
 
 Now, I'm not going to smear a product without backing my claims up, somewhat, so here are a few examples of Edsby's questionable design choices (I'm sure there's more that I either haven't yet come across or can't remember at the moment, but these are a few of the most illuminating examples):
 
-- In EVERY API call, Edsby returns a wealth of data in their JSON response, including:
+- In EVERY API call, Edsby returns a wealth of unnecessary data in their JSON response, including:
 
   - Possibly/maybe the data you actually _asked_ for (Edsby's backend is kind-of sort-of stateful, occasionally),
 
@@ -13,9 +13,9 @@ Now, I'm not going to smear a product without backing my claims up, somewhat, so
     - If you don't do the above correctly, the API either:
        - returns nothing, 
        - returns data you didn't ask for,
-       - returns one of several nonsensical errors, 
+       - returns one of several semi-nonsensical errors, 
        - returns nearly unparseable garbage:
-         - For example, see how [getClassAssignmentList](https://github.com/ctrezevant/PyEdsby/blob/master/edsby.py#L267) has to attempt to handle every different possible case for what Edsby might respond with. CoreFour have done a sensible thing and split closely related data up into two API calls which return different data types depending on what you call first and what parameters you pass. For example:
+         - For example, see how [getClassAssignmentList](https://github.com/ctrezevant/PyEdsby/blob/master/edsby.py#L267) has to attempt to handle every different possible case for what Edsby might respond with. CoreFour have done a sensible thing and split closely related data up into two API calls which return different data types depending on what you call first and what parameters you pass:
            - In retrieving assignment data from the API, you actually have to hit two different API endpoints to get all of the scoring information you need. 
 
             - The first of these returns only the score you received on the assignment, and nothing more. The index of the element is a sub property of the main index of the corresponding element in the second API call's response. The actual score returned is one of the following:
@@ -26,8 +26,6 @@ Now, I'm not going to smear a product without backing my claims up, somewhat, so
             - Or just no score at all (my favorite).
 
          - The second endpoint returns an object containing assignment metadata where each property is a second type of ID. You have to walk the object and cross reference the IDs from the first API response with properties in the second to determine what matches up with what. Not everything matches up with everything else, and not all data is present for all entries. Finding weighting data (max points possible) is much the same as finding the score data, above. 
-
-      -  The `login` method is another example of Edsby's weird statefulness.
 
   - Additionally, data included in Edsby's responses sometimes depend on the HTTP headers and referer. For example, the `Bootstrap` endpoint includes overall averages for every class when on mobile, but omits this data when using the desktop client/endpoint. 
 
